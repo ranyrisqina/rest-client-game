@@ -56,6 +56,7 @@ $games = $result['data']['results'] ?? [];
             <?php endforeach; ?>
         </div>
     <?php endif; ?>
+<p style="text-align:center; color:#888; margin-top:30px;">Dikembangkan oleh Kelompok 5 - Tugas Besar CI/CD</p>
 </div>
 </body>
 </html>
