@@ -1,3 +1,6 @@
 /vendor/
 secret.local.php
 .phpunit.result.cachecomposer.phar
+
+composer.phar
+.phpunit.result.cache

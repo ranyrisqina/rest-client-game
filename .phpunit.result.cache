@@ -1,1 +1,0 @@
-{"version":2,"defects":{"ApiTest::testApiKeyTidakBolehKosong":7,"ApiTest::testValidJsonResponse":7,"ApiTest::testResponseCodeHarus200":7,"ApiTest::testValidSyntax":7},"times":{"ApiTest::testFileExist":0.012,"ApiTest::testValidSyntax":0.469,"ApiTest::testApiKeyTidakBolehKosong":0.004,"ApiTest::testValidJsonResponse":1.212,"ApiTest::testResponseCodeHarus200":1.545}}
